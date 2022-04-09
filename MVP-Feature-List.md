@@ -28,9 +28,9 @@ Below is the list of MVP features for the application.
  - Users can create a note using Rich text editor and use various editing tools to create a fun note!
  - The format can be saved and rendered back how it was to the user upon revisiting the specific note.
 
-**# [[ Below are work in progress... ]]**
 
-  ## 4. Tags
+
+  ## 4. Tags [[ work in progress... ]]
      Users can set a tag on a note and be able to maintain/categorize notes by different tags
 
  - Users can create tags on a note.
@@ -39,14 +39,14 @@ Below is the list of MVP features for the application.
  - Users can delete tags on a note.
  - Users can view a collection of tags.
 
-  ## 5. Shortcuts
+  ## 5. Shortcuts [[ work in progress... ]]
      Users can set a shortcut on a note and be able to view notes with shortcuts quickly.
 
   - Users can create a shortcut on a note.
   - Users can delete a shortcut on a note.
   - Users can view a collection of shortcuts.
 
-  ## 6. Tasks
+  ## 6. Tasks [[ work in progress... ]]
      Users can set a task and be maintain their schedule and view the status of your tasks and its urgencies.
 
   - Users can create task.
