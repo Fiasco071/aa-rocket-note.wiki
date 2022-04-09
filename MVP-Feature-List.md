@@ -49,7 +49,7 @@ Below is the list of MVP features for the application.
    6. Tasks
      Users can set a task and be maintain their schedule and view the status of your tasks and its urgencies.
 
- - Users can create task.
- - Users can read task.
- - Users can edit task.
- - Users can delete task.
+  - Users can create task.
+  - Users can read task.
+  - Users can edit task.
+  - Users can delete task.
