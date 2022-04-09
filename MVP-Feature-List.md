@@ -10,7 +10,7 @@ Below is the list of MVP features for the application.
  - Logged out users are directed to the splash page containing log in / sign up buttons.
 
 
-   ## 2. Notes
+ ## 2. Notes
 
  - Users can write notes.
  - Users can read notes.
