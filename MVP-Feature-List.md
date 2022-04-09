@@ -1,4 +1,5 @@
-Below is the list of MVP features for the application.  <a name="top"> </a>
+
+## Below is the list of MVP features for the application.  <a name="top"> </a>
 
  - [Users](#users) - [Notes](#notes) - [Notebooks](#notebooks) - [Rich Text Editor](#rich) - [Tags](#tags) - [Shortcuts](#shortcuts) - [Tasks](#tasks)  
 
