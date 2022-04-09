@@ -9,6 +9,7 @@ Below is the list of MVP features for the application.
  - Logged in users are directed to the landing page.
  - Logged out users are directed to the splash page containing log in / sign up buttons.
 
+
    ## 2. Notes
 
  - Users can write notes.
