@@ -17,7 +17,7 @@ Below is the list of MVP features for the application.
  - Users can edit notes.
  - Users can delete notes.
 
-   3. Notebook
+  ## 3. Notebook
 
  - Users can create notebooks.
  - Users can read notebooks.
